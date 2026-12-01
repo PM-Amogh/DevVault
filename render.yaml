@@ -15,5 +15,5 @@ services:
         generateValue: true
       - key: JWT_EXPIRES_IN
         value: 7d
-      - key: CLIENT_URL
+      - key: FRONTEND_URL
         sync: false
